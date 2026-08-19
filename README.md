@@ -35,3 +35,7 @@ jupyter notebook water-drinkability-classification.ipynb
 - `water-drinkability-classification.ipynb`: celá práce od načtení dat po závěr
 - `data/water_potability.csv`: zdrojová data
 - `requirements.txt`: použité knihovny
+
+---
+
+Tato práce byla vyhotovena za pomoci [generativní AI](https://claude.com/product/claude-code).
